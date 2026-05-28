@@ -1,0 +1,107 @@
+{
+  "hero": {
+    "badge": "Direito civil, leis e negócios",
+    "title": "Análise jurídica para decisões melhores",
+    "subtitle": "O Congresso IBDCivil reúne artigos, comentários legislativos e leituras estratégicas sobre direito civil, contratos, mercado e inovação jurídica.",
+    "ctaPrimary": {
+      "text": "Ler artigos",
+      "href": "/blog"
+    },
+    "ctaSecondary": {
+      "text": "Conhecer o projeto",
+      "href": "/sobre"
+    },
+    "image": "/uploads/1779920972391-as-novas-mudancas-no-codigo-civil-e-suas-implicacoes-praticas-as-novas-mudancas-no-codigo-civil-e-suas-implicacoes-praticas.jpg",
+    "stats": [
+      {
+        "number": "2026",
+        "label": "agenda jurídica"
+      },
+      {
+        "number": "5+",
+        "label": "frentes editoriais"
+      },
+      {
+        "number": "BR",
+        "label": "direito civil brasileiro"
+      }
+    ]
+  },
+  "socialProof": {
+    "stats": [
+      {
+        "number": "40",
+        "suffix": "+",
+        "label": "análises e guias",
+        "detail": "da teoria civil aos impactos práticos"
+      },
+      {
+        "number": "5",
+        "suffix": "",
+        "label": "eixos de cobertura",
+        "detail": "leis, contratos, negócios, jurisprudência e pesquisa"
+      },
+      {
+        "number": "100",
+        "suffix": "%",
+        "label": "conteúdo editorial",
+        "detail": "clareza, contexto e aplicação prática"
+      },
+      {
+        "number": "0",
+        "suffix": "",
+        "label": "juridiquês gratuito",
+        "detail": "linguagem tecnica sem perder objetividade"
+      }
+    ],
+    "brands": [
+      "Código Civil",
+      "Contratos",
+      "Negócios",
+      "Jurisprudência",
+      "Eventos",
+      "Pesquisa jurídica",
+      "Carreira"
+    ]
+  },
+  "postsGrid": {
+    "label": "Artigos em destaque",
+    "title": "Leituras para acompanhar a pauta civil",
+    "subtitle": "Análises sobre mudanças legislativas, contratos digitais, responsabilidade civil e temas que conectam direito e negócios.",
+    "limit": 6,
+    "ctaText": "Ver todos os artigos",
+    "ctaHref": "/blog"
+  },
+  "about": {
+    "label": "Sobre o Congresso IBDCivil",
+    "title": "Conteúdo jurídico com",
+    "titleAccent": "contexto e aplicação",
+    "text1": "Acompanhamos a evolução do direito civil brasileiro com foco em interpretação, impactos práticos e diálogo entre academia, advocacia e mercado.",
+    "text2": "Aqui você encontra artigos para estudar, preparar apresentações, entender tendências legislativas e tomar decisões mais seguras em negócios civis.",
+    "ctaPrimary": {
+      "text": "Conhecer o projeto",
+      "href": "/sobre"
+    },
+    "ctaSecondary": {
+      "text": "Entrar em contato",
+      "href": "/contato"
+    },
+    "features": [
+      {
+        "number": "01",
+        "title": "Entenda o tema",
+        "description": "Partimos do problema jurídico e explicamos o contexto normativo antes de chegar aos efeitos práticos."
+      },
+      {
+        "number": "02",
+        "title": "Compare impactos",
+        "description": "Relacionamos leis, doutrina, jurisprudência e mercado para facilitar a leitura estratégica de cada assunto."
+      },
+      {
+        "number": "03",
+        "title": "Aplique com critério",
+        "description": "O conteúdo ajuda advogados, estudantes e gestores a formular perguntas melhores e reduzir riscos."
+      }
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "seo": {
+    "title": "Sobre",
+    "description": "Conheça o Congresso IBDCivil, um blog sobre direito civil, leis e negócios para profissionais e estudantes.",
+    "image": "/uploads/1779920972775-dicas-para-preparar-uma-apresentacao-de-sucesso-no-congresso-ibdcivil-dicas-para-preparar-uma-apresentacao-de-sucesso-no-congresso-ibdcivil.jpg"
+  },
+  "hero": {
+    "label": "Sobre nos",
+    "title": "Direito civil com",
+    "titleAccent": "visão prática",
+    "subtitle": "Criamos conteúdos para aproximar legislação, doutrina, jurisprudência e negócios, ajudando leitores a acompanhar temas jurídicos com mais clareza."
+  },
+  "story": {
+    "label": "Nossa proposta",
+    "title": "Curadoria para",
+    "titleAccent": "decidir melhor",
+    "paragraphs": [
+      "O Congresso IBDCivil nasceu como um espaço editorial para acompanhar transformações do direito civil brasileiro e suas consequências para profissionais, estudantes, empresas e pesquisadores.",
+      "Falamos de reformas legislativas, contratos, responsabilidade civil, tecnologia, mercado e produção acadêmica com linguagem objetiva e foco em aplicação.",
+      "Nosso objetivo é transformar temas densos em leituras organizadas: contexto, riscos, oportunidades e perguntas que merecem atenção antes de qualquer decisão jurídica."
+    ],
+    "stats": [
+      {
+        "number": "5",
+        "label": "eixos"
+      },
+      {
+        "number": "10+",
+        "label": "artigos"
+      },
+      {
+        "number": "2026",
+        "label": "agenda"
+      },
+      {
+        "number": "BR",
+        "label": "civil"
+      }
+    ]
+  },
+  "values": {
+    "label": "Nossos critérios",
+    "title": "O que guia cada publicação",
+    "subtitle": "Cada conteúdo busca combinar rigor jurídico, contexto econômico e leitura acessível.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Rigor tecnico",
+        "text": "Tratamos conceitos jurídicos com cuidado, sem transformar complexidade em obscuridade."
+      },
+      {
+        "number": "02",
+        "title": "Aplicação prática",
+        "text": "Relacionamos a teoria civil aos efeitos sobre contratos, empresas, famílias, patrimônio e mercado."
+      },
+      {
+        "number": "03",
+        "title": "Atualização constante",
+        "text": "Acompanhamos debates legislativos, tendências jurisprudenciais e temas emergentes do direito privado."
+      },
+      {
+        "number": "04",
+        "title": "Dialogo aberto",
+        "text": "Valorizamos a ponte entre academia, advocacia, gestão e estudantes em formação."
+      }
+    ]
+  },
+  "timeline": {
+    "label": "Como ajudamos",
+    "title": "Do tema ao impacto",
+    "items": [
+      {
+        "year": "Mapear",
+        "title": "Identificar a mudança jurídica",
+        "text": "Partimos de leis, projetos, julgados ou debates que podem alterar a forma de interpretar relações civis."
+      },
+      {
+        "year": "Explicar",
+        "title": "Organizar conceitos e contexto",
+        "text": "Apresentamos o que esta em jogo, quais institutos aparecem e por que o assunto importa."
+      },
+      {
+        "year": "Conectar",
+        "title": "Ligar direito, mercado e pesquisa",
+        "text": "Mostramos efeitos para contratos, negócios, litígios, eventos acadêmicos e produção jurídica."
+      },
+      {
+        "year": "Aplicar",
+        "title": "Apoiar leituras mais seguras",
+        "text": "Indicamos pontos de atenção para que o leitor formule melhores perguntas antes de agir."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Pronto para acompanhar",
+    "titleAccent": "a pauta civil?",
+    "text": "Explore os artigos e encontre análises sobre leis, contratos, jurisprudência e negócios.",
+    "ctaPrimary": {
+      "text": "Ler artigos",
+      "href": "/blog"
+    },
+    "ctaSecondary": {
+      "text": "Fale conosco",
+      "href": "/contato"
+    }
+  }
+}

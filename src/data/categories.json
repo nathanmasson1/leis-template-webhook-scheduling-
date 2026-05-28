@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Leis e reformas",
+    "slug": "leis",
+    "description": "Análises sobre alterações legislativas, Código Civil e impactos no direito privado"
+  },
+  {
+    "name": "Negócios e contratos",
+    "slug": "negocios",
+    "description": "Conteúdos sobre contratos, empresas, operações civis e segurança jurídica"
+  },
+  {
+    "name": "Jurisprudência",
+    "slug": "jurisprudencia",
+    "description": "Tendências dos tribunais e leituras práticas para o contencioso civil"
+  },
+  {
+    "name": "Eventos e congressos",
+    "slug": "eventos",
+    "description": "Pautas para congressos, apresentações, artigos acadêmicos e networking jurídico"
+  },
+  {
+    "name": "Pesquisa jurídica",
+    "slug": "pesquisa",
+    "description": "Guias de estudo, leitura, escrita e atualização em direito civil"
+  }
+]

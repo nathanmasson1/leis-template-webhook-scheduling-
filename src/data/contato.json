@@ -1,0 +1,86 @@
+{
+  "seo": {
+    "title": "Contato",
+    "description": "Entre em contato com o Congresso IBDCivil para sugestões de pauta, parcerias editoriais e temas sobre direito civil e negócios.",
+    "image": "/uploads/1779920972747-como-produzir-artigos-juridicos-de-qualidade-para-congressos-e-revistas-como-produzir-artigos-juridicos-de-qualidade-para-congressos-e-revistas.jpg"
+  },
+  "hero": {
+    "label": "Contato",
+    "title": "Vamos discutir",
+    "titleAccent": "a pauta jurídica",
+    "subtitle": "Envie sugestões de artigos, convites, dúvidas editoriais ou propostas relacionadas a direito civil, leis e negócios."
+  },
+  "methods": [
+    {
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z\"/><polyline points=\"22,6 12,13 2,6\"/></svg>",
+      "title": "E-mail",
+      "detail": "contato@congressoibdcivil.com.br",
+      "description": "Para pautas, imprensa, eventos e parcerias editoriais."
+    },
+    {
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"/><path d=\"M14 2v6h6\"/><path d=\"M16 13H8\"/><path d=\"M16 17H8\"/><path d=\"M10 9H8\"/></svg>",
+      "title": "Pautas",
+      "detail": "Sugira um tema",
+      "description": "Indique leis, julgados, livros ou debates que merecem análise."
+    },
+    {
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 21h18\"/><path d=\"M5 21V7l8-4v18\"/><path d=\"M19 21V11l-6-4\"/><path d=\"M9 9v.01\"/><path d=\"M9 13v.01\"/><path d=\"M9 17v.01\"/></svg>",
+      "title": "Parcerias",
+      "detail": "Eventos e instituições",
+      "description": "Avaliamos iniciativas alinhadas ao nosso foco editorial jurídico."
+    }
+  ],
+  "form": {
+    "title": "Envie uma mensagem",
+    "subtitle": "Preencha o formulário abaixo e retornaremos assim que possível.",
+    "nameLabel": "Nome",
+    "namePlaceholder": "Seu nome",
+    "emailLabel": "E-mail",
+    "emailPlaceholder": "seu@email.com",
+    "subjectLabel": "Assunto",
+    "subjectPlaceholder": "Selecione um assunto",
+    "subjects": [
+      {
+        "value": "pauta",
+        "label": "Sugestão de pauta"
+      },
+      {
+        "value": "evento",
+        "label": "Evento ou congresso"
+      },
+      {
+        "value": "parceria",
+        "label": "Proposta de parceria"
+      },
+      {
+        "value": "outro",
+        "label": "Outro"
+      }
+    ],
+    "messageLabel": "Mensagem",
+    "messagePlaceholder": "Escreva sua mensagem...",
+    "submitText": "Enviar mensagem",
+    "successText": "Mensagem enviada!"
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "items": [
+      {
+        "q": "O Congresso IBDCivil presta consultoria jurídica?",
+        "a": "Não. O site publica conteúdo editorial e informativo. Casos concretos devem ser analisados por profissional habilitado."
+      },
+      {
+        "q": "Posso sugerir um tema para artigo?",
+        "a": "Sim. Sugestões de leis, julgados, livros e debates de direito civil são bem-vindas."
+      },
+      {
+        "q": "Vocês aceitam parcerias com eventos jurídicos?",
+        "a": "Avaliamos parcerias editoriais quando existe alinhamento com o público e transparência na comunicação."
+      },
+      {
+        "q": "Os artigos substituem parecer profissional?",
+        "a": "Não. Eles servem para informação, estudo e contextualização, sem substituir orientação jurídica individualizada."
+      }
+    ]
+  }
+}

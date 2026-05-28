@@ -1,0 +1,49 @@
+{
+  "name": "Congresso IBDCivil",
+  "description": "Blog sobre direito civil, leis, contratos e negócios para profissionais, estudantes e empreendedores que precisam acompanhar a evolução jurídica brasileira.",
+  "url": "https://www.congressoibdcivil.com.br/",
+  "author": "Congresso IBDCivil",
+  "language": "pt-BR",
+  "logo": "/images/congresso-ibdcivil-logo.png",
+  "footerLogo": "/images/congresso-ibdcivil-logo.png",
+  "favicon": "/favicon.svg",
+  "logoMark": "IBD",
+  "ctaText": "Ler artigos",
+  "ctaHref": "/blog",
+  "theme": {
+    "primary": "#243142",
+    "accent": "#8b5a2b",
+    "font": "outfit",
+    "dark": "#111827"
+  },
+  "social": {
+    "instagram": "",
+    "twitter": "",
+    "facebook": "",
+    "pinterest": "",
+    "youtube": ""
+  },
+  "contact": {
+    "email": "contato@congressoibdcivil.com.br",
+    "phone": "",
+    "address": "Brasil",
+    "name": "Congresso IBDCivil"
+  },
+  "legal": {
+    "terms_last_updated": "",
+    "privacy_last_updated": ""
+  },
+  "phone": "",
+  "address": "Brasil",
+  "ai": {
+    "openaiKey": ""
+  },
+  "footer": {
+    "copyright": "@2026",
+    "description": ""
+  },
+  "seo": {
+    "title": "Congresso IBDCivil",
+    "description": "Análises sobre direito civil, legislação, jurisprudência e negócios para quem acompanha o mercado jurídico brasileiro."
+  }
+}

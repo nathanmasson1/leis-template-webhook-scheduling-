@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "label": "Início",
+      "href": "/",
+      "showCategories": false
+    },
+    {
+      "label": "Artigos",
+      "href": "/blog",
+      "showCategories": true
+    },
+    {
+      "label": "Leis",
+      "href": "/blog?cat=leis"
+    },
+    {
+      "label": "Negócios",
+      "href": "/blog?cat=negocios"
+    },
+    {
+      "label": "Eventos",
+      "href": "/blog?cat=eventos"
+    },
+    {
+      "label": "Sobre",
+      "href": "/sobre"
+    },
+    {
+      "label": "Contato",
+      "href": "/contato"
+    }
+  ]
+}
